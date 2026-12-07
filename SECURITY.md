@@ -1,6 +1,6 @@
 # Security and privacy reports
 
-Do not put credentials, student records, unpublished research, exploit details, or private institutional documents in a public issue. Use [GitHub private vulnerability reporting](https://github.com/Stakforge/aici-campus-commons/security/advisories/new) to contact repository maintainers. Private reporting is enabled for this repository.
+Do not put credentials, student records, unpublished research, exploit details, or private institutional documents in a public issue. Use [GitHub private vulnerability reporting](https://github.com/ai-campus-index/campus-commons/security/advisories/new) to contact repository maintainers. Private reporting is enabled for this repository.
 
 If GitHub private reporting is unavailable, contact an already-known maintainer privately before sharing sensitive details. No response-time service is promised.
 
