@@ -2,7 +2,7 @@
 
 ## Stewardship
 
-AI Campus Index stewards this project, with Stakforge supporting engineering. See [MAINTAINERS.md](MAINTAINERS.md) for the initial contact. We are recruiting additional maintainers and practitioner reviewers across the six domains; no external advisory board or campus partnership is implied. Publish reviewer attribution only with consent.
+[AI Campus Index](https://aicampusindex.com/) stewards this project in its own [GitHub organization](https://github.com/ai-campus-index). [Stakforge](https://stakforge.com/) is the founding technology and development provider, supporting repository engineering and maintenance. This role is disclosed so contributors can distinguish project stewardship from commercial services. Using or contributing to Campus Commons does not require purchasing services from AICI or Stakforge. See [MAINTAINERS.md](MAINTAINERS.md) for the initial contact. We are recruiting additional maintainers and practitioner reviewers across the six domains; no external advisory board or campus partnership is implied. Publish reviewer attribution only with consent.
 
 Routine changes are decided by maintainers after review. Material changes to evaluation standards, data boundaries, or maturity definitions use a public proposal with a 14-day comment window. Record rationale and dissent. A conflicted reviewer recuses. Seek an uninvolved reviewer for conflicts and appeals; if none is available, document that limitation and defer the disputed decision rather than imply independent review. Unresolved disputes and the steward’s rationale are recorded.
 
