@@ -10,7 +10,8 @@
 
 [![Visit AI Campus Index](https://img.shields.io/badge/Explore-AI_Campus_Index-d5ad51?style=flat-square&labelColor=101b30)](https://aicampusindex.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-5b8a83?style=flat-square&labelColor=101b30)](LICENSE)
-[![Validation](https://github.com/Stakforge/aici-campus-commons/actions/workflows/validate.yml/badge.svg)](https://github.com/Stakforge/aici-campus-commons/actions/workflows/validate.yml)
+[![Validation](https://github.com/ai-campus-index/campus-commons/actions/workflows/validate.yml/badge.svg)](https://github.com/ai-campus-index/campus-commons/actions/workflows/validate.yml)
+[![Developed by Stakforge](https://img.shields.io/badge/Developed_by-Stakforge-5b8a83?style=flat-square&labelColor=101b30)](https://stakforge.com/)
 [![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-d5ad51?style=flat-square&labelColor=101b30)](CONTRIBUTING.md)
 
 [Explore the Index](https://aicampusindex.com/) · [Try a skill](#start-with-one-useful-task) · [Browse all 12](#the-skill-library) · [Contribute](#bring-your-experience)
@@ -25,7 +26,7 @@ A faculty member rethinking an assignment. A librarian evaluating a service assi
 
 **Campus Commons gives you a practical place to start—and a place to share what you learn.**
 
-Created by [AI Campus Index](https://aicampusindex.com/) and developed by [Stakforge](https://github.com/Stakforge), this open-source collection turns campus AI questions into repeatable workflows, useful artifacts, and testable outcomes. Use a skill, adapt it to your institution, and help the next campus do better.
+Created by [AI Campus Index](https://aicampusindex.com/) and developed by [Stakforge](https://stakforge.com/), this open-source collection turns campus AI questions into repeatable workflows, useful artifacts, and testable outcomes. Use a skill, adapt it to your institution, and help the next campus do better.
 
 **12 skills · 6 readiness domains · 3 agent workflows · 36 evaluation cases**
 
@@ -47,7 +48,7 @@ No AICI account is required. Start with a synthetic example in an institution-ap
 2. **Try the example.** Give both to your institution-approved assistant, or ask a file-capable agent to read them.
 3. **Inspect the result.** Check evidence, assumptions, calculations, and next steps.
 4. **Make it yours.** Adapt it using public or authorized materials and a practitioner reviewer.
-5. **Share the lesson.** Submit a [field report](https://github.com/Stakforge/aici-campus-commons/issues/new?template=field-report.md)—including what failed.
+5. **Share the lesson.** Submit a [field report](https://github.com/ai-campus-index/campus-commons/issues/new?template=field-report.md)—including what failed.
 
 For example, with this repository available to your assistant:
 
@@ -101,9 +102,9 @@ You do not need to be a developer. A revised faculty exercise, a student access 
 
 | Bring us… | Start with… |
 | --- | --- |
-| A workflow that helped your campus | [Share a field report](https://github.com/Stakforge/aici-campus-commons/issues/new?template=field-report.md) |
-| A campus task that deserves a better approach | [Suggest a skill](https://github.com/Stakforge/aici-campus-commons/issues/new?template=skill-request.md) |
-| A failure we should learn from | [Report a behavior problem](https://github.com/Stakforge/aici-campus-commons/issues/new?template=behavior-failure.md) |
+| A workflow that helped your campus | [Share a field report](https://github.com/ai-campus-index/campus-commons/issues/new?template=field-report.md) |
+| A campus task that deserves a better approach | [Suggest a skill](https://github.com/ai-campus-index/campus-commons/issues/new?template=skill-request.md) |
+| A failure we should learn from | [Report a behavior problem](https://github.com/ai-campus-index/campus-commons/issues/new?template=behavior-failure.md) |
 | Better instructions, examples, or tests | [Read the contribution guide](CONTRIBUTING.md) and open a pull request |
 | Teaching, accessibility, student, research, or operational expertise | Help review a skill in your domain |
 
@@ -144,8 +145,8 @@ All twelve starter skills currently carry **draft** maturity. Our [evaluation gu
 ### Clone and check
 
 ```bash
-git clone https://github.com/Stakforge/aici-campus-commons.git
-cd aici-campus-commons
+git clone https://github.com/ai-campus-index/campus-commons.git
+cd campus-commons
 python scripts/validate_repo.py
 python -m unittest discover -s tests -v
 python skills/measure-ai-pilot-value/scripts/value_calculator.py examples/pilot-value.json
@@ -170,7 +171,9 @@ Structural checks do not establish model reliability or campus outcomes. Record 
 
 Original repository content is available under the [MIT License](LICENSE). AICI names and branding, third-party materials, institutional data, rankings, and private platform code are not relicensed. Use and adapt the workflows; do not imply institutional endorsement or certification.
 
-Stewarded by **AI Campus Index**, with development by **Stakforge**. See [maintainers](MAINTAINERS.md), [governance](GOVERNANCE.md), and [security reporting](SECURITY.md). The initial collection was developed with AI assistance and is open for practitioner review and improvement.
+An open-source initiative stewarded by [**AI Campus Index**](https://aicampusindex.com/). **Developed and maintained by [Stakforge](https://stakforge.com/)**, the founding technology and development provider. Educators, students, researchers, and campus technology teams are invited to help shape what comes next.
+
+Stakforge supports the engineering; community contributions follow the same published review standards, and commercial relationships do not influence Index scores. See [maintainers](MAINTAINERS.md), [governance](GOVERNANCE.md), and [security reporting](SECURITY.md). The initial collection was developed with AI assistance and is open for practitioner review and improvement.
 
 ---
 
