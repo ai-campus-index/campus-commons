@@ -1,6 +1,8 @@
 # Maintainers and practitioner reviewers
 
-AI Campus Index stewards this project, with repository development and maintenance by [Stakforge](https://github.com/Stakforge).
+AI Campus Index stewards this project, with repository development and maintenance by [Stakforge](https://stakforge.com/), the founding technology and development provider.
+
+The project lives in the [AI Campus Index GitHub organization](https://github.com/ai-campus-index).
 
 Initial repository contact: [@stakforge-gage](https://github.com/stakforge-gage).
 
