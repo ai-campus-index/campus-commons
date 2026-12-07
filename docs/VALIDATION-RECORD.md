@@ -22,4 +22,8 @@ Author inspection found no critical failure in those two responses. No numerical
 
 ## Still required
 
-Run the complete behavioral cases and unseen variations on target assistants. Obtain independent practitioner reviews. Test accessibility with real users, verify domain-specific sources, and conduct authorized campus pilots before making outcome claims. CI configuration is included but has not run on a hosted repository.
+Run the complete behavioral cases and unseen variations on target assistants. Obtain independent practitioner reviews. Test accessibility with real users, verify domain-specific sources, and conduct authorized campus pilots before making outcome claims. The structural and calculator checks also passed in GitHub Actions after publication; see the verification below.
+
+## Public repository verification
+
+On 2026-12-07, GitHub Actions run [47856746486](https://github.com/Stakforge/aici-campus-commons/actions/runs/47856746486) completed successfully for launch commit `47f4f9a5e2211d575a3f55057ec4a1fb06da48c5`. The published 80-file tree matched the locally checked source tree. The README banner and layout were inspected in GitHub, the repository website and discovery topics were saved, and private vulnerability reporting was enabled. This verifies publication and automated checks, not field reliability.
