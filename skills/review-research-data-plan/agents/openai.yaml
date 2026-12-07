@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Data Boundary Reviewer"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $review-research-data-plan with the supplied campus materials."

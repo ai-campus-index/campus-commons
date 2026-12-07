@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campus Service Copilot Designer"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $design-campus-service-assistant with the supplied campus materials."

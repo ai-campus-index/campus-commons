@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Opportunity Triage"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $triage-ai-use-case with the supplied campus materials."

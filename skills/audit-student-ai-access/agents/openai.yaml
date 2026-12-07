@@ -1,0 +1,4 @@
+interface:
+  display_name: "Student Access Auditor"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $audit-student-ai-access with the supplied campus materials."

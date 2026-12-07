@@ -1,0 +1,4 @@
+interface:
+  display_name: "Faculty Clinic Builder"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $run-faculty-ai-clinic with the supplied campus materials."

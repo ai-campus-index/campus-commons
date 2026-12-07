@@ -1,0 +1,4 @@
+interface:
+  display_name: "Employer Challenge Studio"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $design-employer-ai-challenge with the supplied campus materials."

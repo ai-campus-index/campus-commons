@@ -1,0 +1,28 @@
+{
+  "schema_version": "commons-evidence-draft/0.1",
+  "institution_label": "Synthetic Example College",
+  "classification": "synthetic",
+  "status": "draft",
+  "domain": "governance",
+  "methodology_version": null,
+  "criterion_id": null,
+  "claim": "An AI policy has been drafted for faculty review.",
+  "implementation_status": "planned",
+  "support_status": "supported",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Synthetic faculty policy agenda",
+      "url": null,
+      "source_date": "2026-12-01",
+      "accessed_at": "2026-12-07",
+      "excerpt_or_note": "The agenda schedules a discussion of a draft; no adoption is documented."
+    }
+  ],
+  "limitations": ["Drafting is not adoption or effective implementation."],
+  "owner_role": "Faculty governance lead",
+  "review_status": "not_reviewed",
+  "next_action": "Verify the faculty review outcome.",
+  "skill_id": "audit-readiness-evidence",
+  "skill_version": "0.1.0"
+}

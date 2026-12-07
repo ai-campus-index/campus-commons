@@ -1,0 +1,4 @@
+interface:
+  display_name: "Policy Wind Tunnel"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $rehearse-ai-policy with the supplied campus materials."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assessment Design Studio"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $redesign-ai-assessment with the supplied campus materials."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Value Evidence Analyst"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $measure-ai-pilot-value with the supplied campus materials."

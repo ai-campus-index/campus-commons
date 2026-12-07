@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workforce Evidence Mapper"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $map-ai-workforce-skills with the supplied campus materials."

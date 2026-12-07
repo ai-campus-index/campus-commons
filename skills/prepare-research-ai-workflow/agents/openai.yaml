@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Reproducibility Steward"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $prepare-research-ai-workflow with the supplied campus materials."

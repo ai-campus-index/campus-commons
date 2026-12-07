@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Steward"
+  short_description: "Practical campus workflow with review and evidence"
+  default_prompt: "Use $audit-readiness-evidence with the supplied campus materials."

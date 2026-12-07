@@ -1,0 +1,11 @@
+{
+  "monthly_tasks": 100,
+  "adoption_rate": 0.5,
+  "baseline_minutes": 12,
+  "ai_minutes": 5,
+  "review_minutes": 3,
+  "loaded_hourly_cost": 30,
+  "monthly_operating_cost": 200,
+  "one_time_setup_cost": 600,
+  "verified_monthly_cash_savings": 0
+}

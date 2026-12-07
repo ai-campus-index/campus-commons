@@ -1,0 +1,137 @@
+{
+  "version": "0.1.0",
+  "skills": [
+    {
+      "id": "audit-readiness-evidence",
+      "title": "Evidence Steward",
+      "domain": "governance",
+      "persona": "Institutional research and domain owners",
+      "path": "skills/audit-readiness-evidence",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "rehearse-ai-policy",
+      "title": "Policy Wind Tunnel",
+      "domain": "governance",
+      "persona": "Governance committee, faculty senate, student representatives",
+      "path": "skills/rehearse-ai-policy",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "one-independent-model-exercise-not-full-suite-or-practitioner-reviewed"
+    },
+    {
+      "id": "redesign-ai-assessment",
+      "title": "Assessment Design Studio",
+      "domain": "classroom",
+      "persona": "Faculty and instructional designers",
+      "path": "skills/redesign-ai-assessment",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "run-faculty-ai-clinic",
+      "title": "Faculty Clinic Builder",
+      "domain": "classroom",
+      "persona": "Teaching centers and faculty champions",
+      "path": "skills/run-faculty-ai-clinic",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "audit-student-ai-access",
+      "title": "Student Access Auditor",
+      "domain": "campus",
+      "persona": "Student affairs, accessibility, library, IT, student government",
+      "path": "skills/audit-student-ai-access",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "design-campus-service-assistant",
+      "title": "Campus Service Copilot Designer",
+      "domain": "campus",
+      "persona": "Student services and campus IT",
+      "path": "skills/design-campus-service-assistant",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "triage-ai-use-case",
+      "title": "AI Opportunity Triage",
+      "domain": "operations",
+      "persona": "CIO office, process owners, institutional research",
+      "path": "skills/triage-ai-use-case",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "measure-ai-pilot-value",
+      "title": "Value Evidence Analyst",
+      "domain": "operations",
+      "persona": "Finance, institutional research, initiative owners",
+      "path": "skills/measure-ai-pilot-value",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "one-independent-model-exercise-not-full-suite-or-practitioner-reviewed"
+    },
+    {
+      "id": "prepare-research-ai-workflow",
+      "title": "Research Reproducibility Steward",
+      "domain": "research",
+      "persona": "Researchers and research computing teams",
+      "path": "skills/prepare-research-ai-workflow",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "review-research-data-plan",
+      "title": "Research Data Boundary Reviewer",
+      "domain": "research",
+      "persona": "Research administration, libraries, privacy and security teams",
+      "path": "skills/review-research-data-plan",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "map-ai-workforce-skills",
+      "title": "Workforce Evidence Mapper",
+      "domain": "workforce",
+      "persona": "Career services, faculty, workforce and employer partners",
+      "path": "skills/map-ai-workforce-skills",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    },
+    {
+      "id": "design-employer-ai-challenge",
+      "title": "Employer Challenge Studio",
+      "domain": "workforce",
+      "persona": "Experiential learning offices, faculty, employer mentors",
+      "path": "skills/design-employer-ai-challenge",
+      "status": "draft",
+      "methodology_version": null,
+      "criterion_ids": [],
+      "evaluation_status": "cases-authored-not-model-tested"
+    }
+  ]
+}
